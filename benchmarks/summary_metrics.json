@@ -1,0 +1,18 @@
+{
+  "track": "AIHT 2027 Track 3.5 — High-Fidelity Pure-CPU vLLM V1 Simulator & Inference Cost Optimization",
+  "engine_target": "vLLM 0.35.0 V1 Engine (Qwen2.5-3B-Instruct, RTX 4090)",
+  "calibration_vs_holdout_isolation": "Calibrated strictly on disjoint DEV split; evaluated blind on 4 HOLDOUT configs + dynamic-history workload (1,540 total live requests)",
+  "verified_4_config_holdout_mean_relative_error": {
+    "prefix_cache_hit_rate_abs_err_pp": 0.0,
+    "ttft_mean_rel_err_pct": 5.1,
+    "ttft_p95_rel_err_pct": 8.85,
+    "tpot_mean_rel_err_pct": 1.98,
+    "output_throughput_rel_err_pct": 1.05
+  },
+  "slo_config_optimization_gain_vs_cached_512_4": {
+    "ttft_p95_delta_pct": -50.11,
+    "output_throughput_delta_pct": 6.4,
+    "makespan_delta_pct": -6.02
+  },
+  "source_release_policy": "Full pure-CPU simulator, profiler/calibration pipeline, workload replayer, and test suite are archived in our timestamped private repository and will be switched to public per the official AIHT 2027 submission schedule."
+}
