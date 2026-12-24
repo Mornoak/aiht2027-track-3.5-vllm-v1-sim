@@ -1,6 +1,6 @@
 # High-Fidelity Pure-CPU vLLM V1 Simulator & Agentic Cost Optimizer (AIHT 2027 Track 3.5)
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![GitHub](https://img.shields.io/badge/GitHub-Mornoak%2Faiht2027--track--3.5--vllm--v1--sim-181717?logo=github)](https://github.com/Mornoak/aiht2027-track-3.5-vllm-v1-sim) [![ModelScope](https://img.shields.io/badge/Open_in_ModelScope-Mornoak-624aff)](https://modelscope.cn/organization/Mornoak)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![GitHub](https://img.shields.io/badge/GitHub-Mornoak%2Faiht2027--track--3.5--vllm--v1--sim-181717?logo=github)](https://github.com/Mornoak/aiht2027-track-3.5-vllm-v1-sim) [![ModelScope](https://img.shields.io/badge/Open_in_ModelScope-Mornoak-624aff)](https://modelscope.cn/datasets/Mornoak/aiht2027-track-3.5-vllm-v1-sim)
 
 > **Competition Repository Notice (AIHT 2027 Signup & Stage Preview)**: To prevent premature cross-team solution leakage during the active competition window, the full pure-CPU simulator, hardware profiling/calibration pipeline, closed-loop workload replayer, and unit-test suite are archived in our timestamped private repository under `Mornoak` and will be published under Apache-2.0 according to the official AIHT 2027 delivery timeline (and shared directly with Track 3.5 Mentors for stage reviews).
 
